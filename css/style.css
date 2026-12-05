@@ -170,10 +170,12 @@ dl, dd, dt, blockquote, figure { margin: 0; }
 
 /* ---------- Brand ---------- */
 .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text-primary); }
-.brand__mark { width: 28px; height: 28px; color: var(--accent); flex-shrink: 0; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+.brand__mark { width: 42px; height: 28px; color: var(--text-primary); flex-shrink: 0; fill: currentColor; }
+.brand__mark .vs-blue { fill: #12A4EC; }
+.brand__mark .vs-ring { fill: none; stroke: #12A4EC; stroke-width: 22; }
 .brand__name { font-size: 17px; font-weight: 700; letter-spacing: -.01em; line-height: 1; white-space: nowrap; }
-.brand__name span { font-weight: 500; color: var(--text-muted); }
-.brand--footer .brand__mark { width: 32px; height: 32px; }
+.brand__name span { font-weight: 700; color: #12A4EC; }
+.brand--footer .brand__mark { width: 48px; height: 32px; }
 .brand--footer .brand__name { font-size: 18px; }
 
 /* ---------- Buttons ---------- */
@@ -933,9 +935,9 @@ body.modal-open { overflow: hidden; }
 @media (min-width: 900px) { .bk { grid-template-columns: 300px minmax(0, 1fr); } }
 .bk__side { padding: 28px 26px; background: var(--bg-abyss); border-right: 1px solid rgba(var(--accent-rgb), .12); display: flex; flex-direction: column; gap: 18px; }
 .bk__brand { display: flex; align-items: center; gap: 10px; color: var(--text-primary); }
-.bk__brand .brand__mark { width: 26px; height: 26px; color: var(--accent); fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+.bk__brand .brand__mark { width: 39px; height: 26px; }
 .bk__brand .brand__name { font-size: 16px; font-weight: 700; letter-spacing: -.01em; }
-.bk__brand .brand__name span { font-weight: 500; color: var(--text-muted); }
+.bk__brand .brand__name span { font-weight: 700; color: #12A4EC; }
 .bk__eyebrow { font-size: 11px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; color: var(--accent); margin-bottom: -10px; }
 .bk__title { font-size: 26px; line-height: 1.15; font-weight: 700; letter-spacing: -.02em; color: var(--text-primary); }
 .bk__meta { display: flex; flex-direction: column; gap: 10px; }
